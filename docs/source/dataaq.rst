@@ -1,7 +1,7 @@
 DAQ Operation
 ==============
 
-To start up data aquitisition (DAQ), there are a few things you need to do. 
+To start up data acquisition (DAQ), there are a few things you need to do. 
 
 #. Log into the stgdaq computer
 #. Start the Scaler, Readout, and SpecTcl programs
@@ -12,7 +12,7 @@ To start up data aquitisition (DAQ), there are a few things you need to do.
 
 Log into stgdaq
 --------------------------
-To log into the stgdaq computer, I recommend using MobaXterm as you will need several terminal windows open to run the DAQ programs. 
+To log into the stgdaq computer, open up a terminal window on the Linux machine in the 5U console area. 
 
 .. code-block:: console
 
@@ -115,6 +115,9 @@ Data Retrieval
 
 Backing up .evt files
 ---------------------
+
+.. note::
+    THIS IS OUTDATED! Due to permission considerations, Manoel is the only one with permission to back up the .evt files and convert them to .root files.
 
 .. note::
     Do NOT back up the evt files for an experiment in your own personal space. It belongs in the groupspace where it is easily accessible.

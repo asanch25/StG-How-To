@@ -4,6 +4,71 @@ This section will go over how we go about changing energies on St. George, as we
 
 5U Steps
 --------
+On the 5U side of things, you have two primary tasks. 
+#. Decrease(or increase) the beam energy.
+#. Verify 5U quartz images match the reference image of the initial St. George non-steering tune.
+
+.. warning::
+  Before you start even dreaming about making an energy change, verify that the 5U magnet master reference is on!
+
+We will assume you are lowering the energy as if you are scanning a resonance, and that the energy change you are making is small (1-2 gauss in NMR).
+#. Close cup 2 (the cup after the analyzing magnet).
+#. Slowly lower the 5U analyzing magnet current while looking at the NMR probe reading until you are ~0.1G above the location you want to be at. The magnet does tend to drift downwards a tiny amount.
+#. Slightly adjust the voltage of the accelerator until you have a similar balance that you did previously at the analyzing slits.
+
+Discussing how to do larger energy changes are outside the scope of this guide and are really the job of the 5U operator to know how to do. The most important thing is to not overshoot the NMR and to make sure you have the master reference on.
+
+After lowering the energy, there are some manual things on the 5U beamline you have to adjust, based on the scaled tune that we use in our run spreadsheets.
+#. 5U Wien filter electric field.
+#. 5U Wien filter magnetic field.
+
+The 5U Wien filter electric field should just be set to what the scaled value is in the run spreadsheet. The 5U Wien filter magnetic field however, will be used in the next step when we look at the Pre-Switching magnet (PreSWM) quartz.
+
+Send the beam (attenuated with the 5U attenuator if needed) to the PreSWM quartz and compare to whatever reference image you have from the initial non-steering tune. 
+If you have not touched the 5U Wien filter magnetic field, it will likely be off slightly vertically. Adjust the current to the magnet slightly until the image matches. 
+There is no general rule for "how good" that matching needs to be, as the charge collection grid on the quartz makes things difficult to see, but you should be able to get very close. If there is any visible horizontal 
+deviation, more careful consideration must be made as to how to proceed. Once this quartz image has been checked and verified, you will now move onto St. George.
+
+St. George Steps
+-----------------
+
+.. warning::
+  These steps are assuming that you have gone through the procedure to remove the gas from the target
+
+
+
+Before we can do our verification, the following things need to be done:
+* Close elastic detector shutters.
+* Fully open PreSWM slits
+* Scale St. George vertical and horizontal triplets (manual).
+* Scale St. George magnets (magnet control program).
+* Scale St. George Wien filter E field (WF control program).
+* Remove MCP1, MCP2, and Si detector. 
+* Bias detectors down.
+
+Now that those steps have been completed and the beam up to the PreSWM quartz is good, 
+there are several things that need to be verified on St. George before we are good to run again.
+* HIPPO quartz image.
+* Transmission through the 2mm collimator.
+* Current on mass slits.
+
+Verification of the HIPPO quartz image is very similar to what we do on at the PreSWM quartz. With the HIPPO exit cup and the PreSWM cup closed,
+you are good to remove the HIPPO entrance cup and insert the HIPPO quartz.
+
+.. note::
+  The HIPPO entrance cup and HIPPO quartz are inserted into the same location. One cannot be inserted without the other one having been removed.
+
+Once the HIPPO entrance quartz is in, you may send beam to it to view the location of the beamspot. Overlay the reference image on top of it,
+and as long as it is the same we are good to go. If the beamspot is clearly off horizontally, sometimes the SWM does not scale down well with small energy
+changes. If it is clearly deviated from the scaled value in the spreadsheet, record its current value in the ELOG and slowly nudge it down until you reach the
+scaled value in the spreadsheet. If that still does not fix the image, other things will need to be considered.
+
+
+
+
+
+
+
 On the 5U side of things, we need to actually lower the terminal voltage so that we are producing a beam that is lower in energy. The steps to do so are as follows
 
 * Double check that the 5U master reference is on
