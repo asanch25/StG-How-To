@@ -12,9 +12,7 @@ Welcome to the St. George How to Guide!
 #. St. George Operation
 #. HIPPO Guide
 #. Data retrieval and conversion
-
-
-.. #. Energy Change Procedure 
+#. Energy Change Procedure 
 
 .. note::
 
