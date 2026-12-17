@@ -114,6 +114,17 @@ Once the collimator has fully moved out, the position will likely report as some
 
 Once that is complete, we are done with checking the collimator transmission. Next step (or should this be the prior step??????) is to check the mass slit currents.
 
+Directly after the St. George Wien filter, there are a pair of metal slits we put in place to further improve rejection of leaky beam.
+As part of the process for finalizing the reference tune, a scan of those slits was done to see where they begin to intercept the beam, 
+and they are set at a position right on the edge of where that intercept occurs. The current reading on these slits should have been recorded 
+as part of documenting that reference tune. 
+
+.. note::
+  The current on mass slit left and right might not necessarily be the same. We have observed that whatever hits them when they are positioned away from the center of the beam is asymmetric.
+
+When you send direct beam (without the collimator in place) to the detector cup, the current on those slits is another diagnostic
+that we have to verify that the tune has not dramatically shifted after the energy change. 
+
 
 
 
