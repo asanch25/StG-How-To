@@ -72,12 +72,43 @@ If the beamspot is consistent with the reference image, then we move on to check
 that should already be open to control the some of the various slits around St. George. In the terminal labelled "Collimator", or something similar, enter the command:
 
 .. code-block:: console
-  S.move('col','out',100000)
+  S.move('col','out',1000000)
 
 The number of steps there is arbitrary, if the collimator was properly removed prior to the run, the terminal should report:
 
 .. code-block:: console
   motor # is all the way out!
+
+Once you have verified that it is all the way out, go to the run plan and verify the number of steps to reach
+the 2mm collimator and enter the command:
+
+.. code-block:: console
+  S.move('col','in', <run plan 2mm collimator position>)
+
+It will take a minute or two, but eventually the slit will reach its final position. Once you are here you will measure the current
+on the HIPPO entrance cup, and the current on the detector cup (cup 5.) The ratio of detector cup current to entrance cup current
+should be upwards of 95%, and ideally as close to 100% as possible. Once you are satisfied with that, we will check the 1mm collimator transmission. 
+Go to the run plan and find the step position of the 1mm collimator. Then in the Spyder collimator terminal you can do,
+
+.. code-block:: console
+  S.move('col','in', <run plan 1mm collimator position> - <run plan 2mm collimator position>)
+
+This will move the collimator in by the difference in steps between the 2mm and 1mm collimators. Once it has finished, you will repeat the measurement
+of HIPPO entrance cup current and detector cup current. There isn't truly an expected value here, but it should have been recorded as part of the reference tune that 
+we started with for the run. As long as it isn't radically different than that (what does that mean though huh?), you are ok to continue. Fully remove the collimator by
+going out with some huge number of steps.
+
+.. code-block:: console
+  S.move('col','out',1000000) #move collimator all the way out
+ 
+Once the collimator has fully moved out, the position will likely report as something slightly different than one. To reset the zero point do:
+
+.. code-block:: console
+  S.reset('col')
+
+Once that is complete, we are done with checking the collimator transmission. Next step (or should this be the prior step??????) is to check the mass slit currents.
+
+
 
 
 
