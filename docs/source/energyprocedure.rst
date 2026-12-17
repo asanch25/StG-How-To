@@ -5,6 +5,7 @@ This section will go over how we go about changing energies on St. George, as we
 5U Steps
 --------
 On the 5U side of things, you have two primary tasks. 
+
 #. Decrease(or increase) the beam energy.
 #. Verify 5U quartz images match the reference image of the initial St. George non-steering tune.
 
@@ -12,6 +13,7 @@ On the 5U side of things, you have two primary tasks.
   Before you start even dreaming about making an energy change, verify that the 5U magnet master reference is on!
 
 We will assume you are lowering the energy as if you are scanning a resonance, and that the energy change you are making is small (1-2 gauss in NMR).
+
 #. Close cup 2 (the cup after the analyzing magnet).
 #. Slowly lower the 5U analyzing magnet current while looking at the NMR probe reading until you are ~0.1G above the location you want to be at. The magnet does tend to drift downwards a tiny amount.
 #. Slightly adjust the voltage of the accelerator until you have a similar balance that you did previously at the analyzing slits.
@@ -19,6 +21,7 @@ We will assume you are lowering the energy as if you are scanning a resonance, a
 Discussing how to do larger energy changes are outside the scope of this guide and are really the job of the 5U operator to know how to do. The most important thing is to not overshoot the NMR and to make sure you have the master reference on.
 
 After lowering the energy, there are some manual things on the 5U beamline you have to adjust, based on the scaled tune that we use in our run spreadsheets.
+
 #. 5U Wien filter electric field.
 #. 5U Wien filter magnetic field.
 
@@ -38,6 +41,7 @@ St. George Steps
 
 
 Before we can do our verification, the following things need to be done:
+
 * Close elastic detector shutters.
 * Fully open PreSWM slits
 * Scale St. George vertical and horizontal triplets (manual).
@@ -48,6 +52,7 @@ Before we can do our verification, the following things need to be done:
 
 Now that those steps have been completed and the beam up to the PreSWM quartz is good, 
 there are several things that need to be verified on St. George before we are good to run again.
+
 * HIPPO quartz image.
 * Transmission through the 2mm collimator.
 * Current on mass slits.
