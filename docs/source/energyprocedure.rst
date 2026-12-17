@@ -54,7 +54,7 @@ Now that those steps have been completed and the beam up to the PreSWM quartz is
 there are several things that need to be verified on St. George before we are good to run again.
 
 * HIPPO quartz image.
-* Transmission through the 2mm collimator.
+* Transmission through the 2mm and 1mm collimator.
 * Current on mass slits.
 
 Verification of the HIPPO quartz image is very similar to what we do on at the PreSWM quartz. With the HIPPO exit cup and the PreSWM cup closed,
@@ -65,8 +65,19 @@ you are good to remove the HIPPO entrance cup and insert the HIPPO quartz.
 
 Once the HIPPO entrance quartz is in, you may send beam to it to view the location of the beamspot. Overlay the reference image on top of it,
 and as long as it is the same we are good to go. If the beamspot is clearly off horizontally, sometimes the SWM does not scale down well with small energy
-changes. If it is clearly deviated from the scaled value in the spreadsheet, record its current value in the ELOG and slowly nudge it down until you reach the
+changes. If it is clearly deviated from the scaled value in the spreadsheet, record its current **hall probe** value in the ELOG and slowly nudge it down until you reach the
 scaled value in the spreadsheet. If that still does not fix the image, other things will need to be considered.
+
+If the beamspot is consistent with the reference image, then we move on to check the transmission through the target collimators. On the St. George control program open the **Spyder** 
+that should already be open to control the some of the various slits around St. George. In the terminal labelled "Collimator", or something similar, enter the command:
+
+.. code-block:: console
+  S.move('col','out',100000)
+
+The number of steps there is arbitrary, if the collimator was properly removed prior to the run, the terminal should report:
+
+.. code-block:: console
+  motor # is all the way out!
 
 
 
