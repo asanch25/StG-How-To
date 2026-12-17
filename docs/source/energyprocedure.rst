@@ -75,7 +75,7 @@ that should already be open to control the some of the various slits around St. 
 
   S.move('col','out',1000000)
 
-The number of steps there is arbitrary, if the collimator was properly removed prior to the run, the terminal should report:
+The number of steps there is arbitrary. If the collimator was properly removed prior to the run, the terminal should report:
 
 .. code-block:: console
 
@@ -109,7 +109,7 @@ going out with some huge number of steps.
 Once the collimator has fully moved out, the position will likely report as something slightly different than one. To reset the zero point do:
 
 .. code-block:: console
-  
+
   S.reset('col')
 
 Once that is complete, we are done with checking the collimator transmission. Next step (or should this be the prior step??????) is to check the mass slit currents.
